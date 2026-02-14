@@ -16,6 +16,7 @@ const (
 func main() {
 	// Connect to RabbitMQ
 	connection, err := amqp.Dial(rabbitMQURL)
+
 	if err != nil {
 		log.Fatal("Failed to connect to RabbitMQ:", err)
 	}
